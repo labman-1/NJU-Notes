@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/大二/ics/hw/hw4.md",
+                "file": "NJU-notes/DLCO/LaTex.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "hw4"
+              "title": "LaTex"
             }
           }
         ]
@@ -219,11 +219,21 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "6a429540b28ae1c9",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
-    "NJU-notes/大二/ics/hw/hw2.md",
-    "NJU-notes/大二/ics/hw/hw4.md",
+    "NJU-notes/DLCO/Lesson 0 计算机是如何工作的.md",
+    "NJU-notes/DLCO/Lesson 1、2、3 语言与进制.md",
+    "NJU-notes/DLCO/Lesson 4 数字逻辑基础.md",
+    "NJU-notes/DLCO/卡诺图与蕴含项.md",
+    "NJU-notes/DLCO/时序逻辑电路.md",
+    "NJU-notes/DLCO/实验2、组合逻辑部件设计 实验报告.md",
+    "NJU-notes/DLCO/实验1：基本逻辑部件设计 实验报告.md",
+    "NJU-notes/DLCO/第8章课后习题.md",
+    "NJU-notes/DLCO/标志位.md",
     "NJU-notes/健身/健身.md",
+    "NJU-notes/健身/基础名词概念.md",
+    "NJU-notes/大二/ics/hw/hw4.md",
+    "NJU-notes/大二/ics/hw/hw2.md",
     "NJU-notes/大二/ics/note/位域与内联汇编.md",
     "NJU-notes/大二/ics/note",
     "NJU-notes/大二/计算机网络/note/第五章网络层控制平面/5.4 ISP之间的路由选择：BGP.md",
@@ -240,11 +250,6 @@
     "NJU-notes/大二/数据结构/树/伸展树.md",
     "NJU-notes/大二/数据结构/树/森林与二叉树转换.md",
     "NJU-notes/大二/数据结构/树/二叉搜索树.md",
-    "NJU-notes/大二/数据结构/树/哈夫曼树.md",
-    "NJU-notes/大二/数据结构/树/线索二叉树.md",
-    "NJU-notes/大二/数据结构/树/红黑树.md",
-    "NJU-notes/大二/数据结构/树/AVL树.md",
-    "NJU-notes/大二/数据结构/树/搜索树总览.md",
     "NJU-notes/大二/数据结构/树/模板代码/哈夫曼树_202611182318.cpp",
     "NJU-notes/大二/数据结构/树/模板代码",
     "NJU-notes/大二/数据结构/树/哈夫曼树_202611182317.cpp",
@@ -252,11 +257,6 @@
     "NJU-notes/大二/数据结构/树/哈夫曼树_202611182316-2.cpp",
     "NJU-notes/大二/数据结构/树/哈夫曼树_202611182316-1.cpp",
     "NJU-notes/大二/数据结构/树/哈夫曼树_202611182316.cpp",
-    "NJU-notes/大二/数据结构/树/树.md",
-    "NJU-notes/大二/数据结构/树/二叉树.md",
-    "NJU-notes/大二/数据结构/数据结构.md",
-    "NJU-notes/数学/概率论与数理统计/常见概率分布汇总表.md",
-    "NJU-notes/数学/概率论与数理统计/第五章 大数定律与中心极限定理.md",
     "NJU-notes/assets/面向连接的传输：TCP_202611161146.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611161136.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611142328.png",

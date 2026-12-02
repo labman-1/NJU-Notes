@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/大二/元认知/0911：兴趣与内驱.md",
+                "file": "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0911：兴趣与内驱"
+              "title": "6.3多点访协议"
             }
           }
         ]
@@ -219,8 +219,12 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0781a4b853606a81",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
+    "NJU-notes/大二/元认知/1113：刻意练习：如何构建知识体系.md",
+    "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
+    "NJU-notes/大二/元认知/课程名单（动态更新）.md",
+    "NJU-notes/大二/元认知/课程通知公告.md",
     "NJU-notes/大二/元认知/0911：兴趣与内驱.md",
     "vibeLearning/notes/元认知/快速入门挑战营-文案与模板.md",
     "NJU-notes/大二/元认知/作业批改：苏涵瑜.md",
@@ -246,10 +250,6 @@
     "NJU-notes/DLCO/第8章课后习题.md",
     "NJU-notes/DLCO/标志位.md",
     "NJU-notes/健身/健身.md",
-    "NJU-notes/健身/基础名词概念.md",
-    "NJU-notes/大二/ics/hw/hw4.md",
-    "NJU-notes/大二/ics/hw/hw2.md",
-    "NJU-notes/大二/ics/note/位域与内联汇编.md",
     "NJU-notes/大二/ics/note",
     "NJU-notes/大二/计算机网络/note/第5章网络层控制平面",
     "NJU-notes/大二/计算机网络/note/第4章",

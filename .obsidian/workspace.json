@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/数学/概率论与数理统计/卷积公式.md",
+                "file": "资本论.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "卷积公式"
+              "title": "资本论"
             }
           }
         ]
@@ -219,8 +219,10 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "6a429540b28ae1c9",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
+    "NJU-notes/数学/概率论与数理统计/卷积公式.md",
+    "资本论.md",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194021738",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194004273",
     "NJU-notes/数学/概率论与数理统计/第8章 假设检验.md.tmp.8304.1796193984071",
@@ -252,14 +254,12 @@
     "NJU-notes/大二/计算机网络/note/第5章网络层控制平面/SDN控制平面.md",
     "NJU-notes/大二/计算机网络/note/第5章网络层控制平面/5.4 ISP之间的路由选择：BGP.md",
     "NJU-notes/大二/计算机网络/note/第5章网络层控制平面/5.3自治系统内部的路由选择.md",
-    "NJU-notes/大二/计算机网络/note/第5章网络层控制平面/5.2路由选择算法.md",
     "NJU-notes/assets/数据的存储_202611282226.png",
     "NJU-notes/大二/ics/note",
     "NJU-notes/大二/计算机网络/note/第5章网络层控制平面",
     "NJU-notes/大二/计算机网络/note/第4章",
     "NJU-notes/大二/数据结构/树/模板代码/哈夫曼树_202611182318.cpp",
     "NJU-notes/大二/数据结构/树/模板代码",
-    "NJU-notes/大二/数据结构/树/哈夫曼树_202611182317.cpp",
     "NJU-notes/assets/面向连接的传输：TCP_202611161146.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611161136.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611142328.png",

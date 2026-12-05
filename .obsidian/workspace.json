@@ -35,7 +35,8 @@
               "title": "6.2差错检测和纠正"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -233,11 +234,12 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "4a88fcb6b4062613",
+  "active": "0f851c493561fd4e",
   "lastOpenFiles": [
+    "NJU-notes/assets/6.2差错检测和纠正_202612051613.png",
+    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.2差错检测和纠正.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
-    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/计算机网络/带宽、时延与分组交换.md",
     "NJU-notes/大二/ics/hw/hw5.md",
     "NJU-notes/大二/ics/note/数据的存储.md",
@@ -260,7 +262,6 @@
     "NJU-notes/c++ and algorithm/二分.md",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md",
     "NJU-notes/数学/概率论与数理统计/第6章 样本及抽样分布.md",
-    "NJU-notes/数学/概率论与数理统计/第5章 大数定律与中心极限定理.md",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194021738",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194004273",
     "NJU-notes/数学/概率论与数理统计/第8章 假设检验.md.tmp.8304.1796193984071",

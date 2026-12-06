@@ -233,10 +233,11 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0781a4b853606a81",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
-    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.2差错检测和纠正.md",
+    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
+    "NJU-notes/assets/hw4_202612061400.jpg",
     "NJU-notes/assets/6.2差错检测和纠正_202612051616.png",
     "NJU-notes/assets/6.2差错检测和纠正_202612051615.png",
     "NJU-notes/assets/6.2差错检测和纠正_202612051613.png",
@@ -279,7 +280,6 @@
     "NJU-notes/assets/面向连接的传输：TCP_202611161146.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611161136.png",
     "NJU-notes/assets/面向连接的传输：TCP_202611142328.png",
-    "NJU-notes/assets/可靠数据传输（RDT）_202611102315.png",
     "P17_202606091551.canvas"
   ]
 }

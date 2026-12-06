@@ -35,8 +35,7 @@
               "title": "6.2差错检测和纠正"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -234,10 +233,11 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0f851c493561fd4e",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
-    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
+    "NJU-notes/assets/hw4_202612061422.jpg",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.2差错检测和纠正.md",
+    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/assets/hw4_202612061400.jpg",
     "NJU-notes/assets/6.2差错检测和纠正_202612051616.png",
     "NJU-notes/assets/6.2差错检测和纠正_202612051615.png",

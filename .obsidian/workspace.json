@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
+                "file": "NJU-notes/大二/ics/note/数据的存储.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6.3多点访协议"
+              "title": "数据的存储"
             }
           }
         ]
@@ -233,10 +233,11 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0781a4b853606a81",
+  "active": "4a88fcb6b4062613",
   "lastOpenFiles": [
-    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
+    "NJU-notes/大二/ics/note/数据的存储.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
+    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.2差错检测和纠正.md",
     "NJU-notes/assets/hw4_202612061422.jpg",
     "NJU-notes/assets/hw4_202612061400.jpg",
@@ -245,7 +246,6 @@
     "NJU-notes/assets/6.2差错检测和纠正_202612051613.png",
     "NJU-notes/大二/计算机网络/带宽、时延与分组交换.md",
     "NJU-notes/大二/ics/hw/hw5.md",
-    "NJU-notes/大二/ics/note/数据的存储.md",
     "NJU-notes/大二/ics/note/位域与内联汇编.md",
     "NJU-notes/大二/ics/note/寻址方式.md",
     "NJU-notes/c++ and algorithm/图论/最短路径算法.md",

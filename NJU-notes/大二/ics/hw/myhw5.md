@@ -89,15 +89,14 @@ swap.c：
 
 | 符号    | 是否在 swap.o 的符号表中 | 定义模块   | 符号类型 | 节                 |
 | ----- | ---------------- | ------ | ---- | ----------------- |
-| buf   | 在                | main.o | 外部符号 | ——（main.o的.data节） |
-| bufp0 |                  |        |      |                   |
-| bufp1 |                  |        |      |                   |
-| incr  |                  |        |      |                   |
-| count |                  |        |      |                   |
-| swap  |                  |        |      |                   |
-| temp  |                  |        |      |                   |
+| buf   | 在                | main.o | 外部   | ——（main.o的.data节） |
+| bufp0 | 在                | swap.o | 全局   | .data             |
+| bufp1 | 在                | swap.o | 本地   | .bss              |
+| incr  | 在                | swap.o | 本地   | .text             |
+| count | 在                | swap.o | 本地   | .bss              |
+| swap  | 在                | swap.o | 全局   | .text             |
+| temp  | 不在               | -      | -    | -                 |
 
-*（表格下面逐个符号写理由）*
 
 ## 习题 5
 

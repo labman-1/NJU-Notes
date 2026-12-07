@@ -180,7 +180,7 @@ int p1()
 **解答**
 
 ```
-① REF(m1.main) → DEF(______.______)
+① REF(m1.main) → DEF(m1.main)
 ② REF(m2.main) → DEF(______.______)
 ③ REF(m1.p1)   → DEF(______.______)
 ④ REF(m1.x)    → DEF(______.______)

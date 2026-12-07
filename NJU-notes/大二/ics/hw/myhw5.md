@@ -134,15 +134,15 @@ proc1.c（图 5.31b）：
 **解答**
 
 **(1)**
-强符号：x,y,z,proc1
-COMMON符号：x
+强符号：main.c中的x,z,函数main，proc1.c中的函数proc1
+COMMON符号：main.c的y，proc1.c的x
 
 **(2)**
-
-打印结果：
-
+打印结果：我不知道，试图将unsigned x赋值为-1.5，这是未定义行为吧
 调用 proc1() 前：
+&x
 
+&z
 调用 proc1() 后：
 
 第 3 行改为 “short y=1, z=2;” 后的打印结果：

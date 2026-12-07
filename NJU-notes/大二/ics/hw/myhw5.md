@@ -252,9 +252,15 @@ filesz 是该段在文件中所占的字节数，memsz 是该段在存储器中�
 
 **(1)**
 
+`gcc -static -o p p.o libx.a liby.a`
+
 **(2)**
 
+`gcc -static -o p p.o libx.a liby.a libx.a`
+
 **(3)**
+
+`gcc -static -o p p.o libx.a liby.a libx.a libz.a`
 
 ## 习题 11
 

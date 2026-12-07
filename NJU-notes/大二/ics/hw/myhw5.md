@@ -181,10 +181,10 @@ int p1()
 
 ```
 ① REF(m1.main) → DEF(m1.main)
-② REF(m2.main) → DEF(______.______)
-③ REF(m1.p1)   → DEF(______.______)
-④ REF(m1.x)    → DEF(______.______)
-⑤ REF(m2.x)    → DEF(______.______)
+② REF(m2.main) → DEF(m2.main)
+③ REF(m1.p1)   → DEF(m2.p1)
+④ REF(m1.x)    → DEF(m1.x)
+⑤ REF(m2.x)    → DEF(m2.x)
 ```
 
 *（每个空后面写一句理由）*

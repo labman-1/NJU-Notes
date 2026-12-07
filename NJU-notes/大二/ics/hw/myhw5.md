@@ -211,10 +211,10 @@ int p1()
 **解答**
 
 ```
-① REF(m1.main) → DEF(m1.main)
-② REF(m2.main) → DEF(m2.main)
+① REF(m1.main) → DEF()错误，m1中不存在对main的引用
+② REF(m2.main) → DEF(m1.main)
 ③ REF(m1.p1)   → DEF(m2.p1)
-④ REF(m1.x)    → DEF(m1.x)
+④ REF(m1.x)    → DEF()错误，x是局部变量，不存在关联
 ⑤ REF(m2.x)    → DEF(m2.x)
 ```
 

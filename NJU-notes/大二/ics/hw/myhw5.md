@@ -40,8 +40,6 @@ test.c（图 5.30）：
 | sum | 在                | test.o | 全局符号 | .text               |
 | i   | 不在               | ——     | ——   | ——                  |
 
-*（表格下面逐个符号写理由）*
-
 ## 习题 4
 
 **题目**：假设一个 C 程序有两个源文件 main.c 和 swap.c，其中 main.c 中的内容如图 5.9a 所示，swap.c 中的内容如下：
@@ -211,14 +209,12 @@ int p1()
 **解答**
 
 ```
-① REF(m1.main) → DEF()错误，m1中不存在对main的引用
+① REF(m1.main) → DEF()m1中不存在对main的引用
 ② REF(m2.main) → DEF(m1.main)
 ③ REF(m1.p1)   → DEF(m2.p1)
-④ REF(m1.x)    → DEF()错误，x是局部变量，不存在关联
+④ REF(m1.x)    → DEF()x是局部变量，不存在关联
 ⑤ REF(m2.x)    → DEF(m2.x)
 ```
-
-*（每个空后面写一句理由）*
 
 ## 习题 8
 

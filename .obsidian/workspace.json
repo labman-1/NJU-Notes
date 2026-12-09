@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,7 +248,7 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0781a4b853606a81",
+  "active": "000620b28606ad69",
   "lastOpenFiles": [
     "NJU-notes/大二/ics/hw/myhw5.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.4LANs.md",

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/大二/ics/hw/hw5.md",
+                "file": "NJU-notes/大二/计算机网络/课后习题/hw4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "hw5"
+              "title": "hw4"
             }
           },
           {
@@ -250,9 +250,10 @@
   },
   "active": "000620b28606ad69",
   "lastOpenFiles": [
+    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
+    "NJU-notes/大二/ics/hw/hw5.md",
     "NJU-notes/大二/ics/hw/myhw5.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.4LANs.md",
-    "NJU-notes/大二/ics/hw/hw5.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/链路层和局域网.md",
     "NJU-notes/大二/ics/note/数据的存储.md",
     "NJU-notes/大二/ics/note/Linux指令.md",
@@ -261,7 +262,6 @@
     "NJU-notes/大二/ics/hw/hw4.md",
     "NJU-notes/大二/ics/hw/my",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.3多点访协议.md",
-    "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/计算机网络/课后习题/251870092陈湘宇.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.2差错检测和纠正.md",
     "NJU-notes/assets/hw4_202612061422.jpg",

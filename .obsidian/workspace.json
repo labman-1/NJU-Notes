@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.4LANs.md",
+                "file": "NJU-notes/English/备考六级.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6.4LANs"
+              "title": "备考六级"
             }
           }
         ],
@@ -248,11 +248,13 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "000620b28606ad69",
+  "active": "6a429540b28ae1c9",
   "lastOpenFiles": [
+    "NJU-notes/English/备考六级.md.tmp.11644.1796979123340",
+    "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.4LANs.md",
+    "NJU-notes/English/备考六级.md",
     "NJU-notes/大二/ics/hw/myhw5.md",
     "NJU-notes/大二/ics/hw/myhw5.md.tmp.13144.32b6618f2282",
-    "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/6.4LANs.md",
     "NJU-notes/大二/计算机网络/课后习题/hw4.md",
     "NJU-notes/大二/ics/hw/hw5.md",
     "NJU-notes/大二/计算机网络/note/第6章链路层和局域网/链路层和局域网.md",
@@ -281,7 +283,6 @@
     "NJU-notes/c++ and algorithm/图论/拓扑排序.md",
     "NJU-notes/c++ and algorithm/面向对象/函数式编程.md",
     "NJU-notes/c++ and algorithm/面向对象/未命名.md",
-    "NJU-notes/c++ and algorithm/图论/LCA 与树上搜索.md",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194021738",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194004273",
     "NJU-notes/数学/概率论与数理统计/第8章 假设检验.md.tmp.8304.1796193984071",

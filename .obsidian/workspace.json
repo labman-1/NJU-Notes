@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NJU-notes/数学/离散数学/P6.md",
+                "file": "NJU-notes/c++ and algorithm/图论/SPFA检测负环.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "P6"
+              "title": "SPFA检测负环"
             }
           }
         ],
@@ -248,8 +248,11 @@
       "obsidian-spaced-repetition:复习卡片": false
     }
   },
-  "active": "0781a4b853606a81",
+  "active": "000620b28606ad69",
   "lastOpenFiles": [
+    "NJU-notes/c++ and algorithm/图论/图论.md",
+    "NJU-notes/c++ and algorithm/图论/拓扑排序.md",
+    "NJU-notes/c++ and algorithm/c++ and algorithm.md",
     "NJU-notes/数学/离散数学/P6.md",
     "NJU-notes/数学/离散数学/P1.md",
     "NJU-notes/English/备考六级.md",
@@ -282,9 +285,6 @@
     "NJU-notes/c++ and algorithm/小焚决/变题.md",
     "NJU-notes/c++ and algorithm/小焚决/快读快写.md",
     "NJU-notes/c++ and algorithm/小焚决/快速初始化.md",
-    "NJU-notes/c++ and algorithm/图论/图的连通性.md",
-    "NJU-notes/c++ and algorithm/图论/最小生成树（MST）.md",
-    "NJU-notes/c++ and algorithm/图论/拓扑排序.md",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194021738",
     "NJU-notes/数学/概率论与数理统计/第7章 参数估计.md.tmp.8304.1796194004273",
     "NJU-notes/数学/概率论与数理统计/第8章 假设检验.md.tmp.8304.1796193984071",

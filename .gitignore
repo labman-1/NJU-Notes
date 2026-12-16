@@ -1,0 +1,13 @@
+# Local layout, caches and assistant state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+.mimosa/
+.workbuddy/
+.zcode/
+.qoder/
+.claude/
+*.md.tmp.*
+Thumbs.db
+.DS_Store

@@ -2,12 +2,14 @@
   "promptDelete": false,
   "showLineNumber": true,
   "alwaysUpdateLinks": true,
-  "attachmentFolderPath": "NJU-notes/assets",
+  "attachmentFolderPath": "92 附件",
   "pdfExportSettings": {
     "includeName": false,
     "pageSize": "Letter",
     "landscape": false,
     "margin": "0",
     "downscalePercent": 100
-  }
+  },
+  "newFileLocation": "folder",
+  "newFileFolderPath": "90 收件箱"
 }

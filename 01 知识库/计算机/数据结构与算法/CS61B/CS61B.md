@@ -9,6 +9,13 @@
 - **图与编码**　[[MST]] · [[Shortest Path]] · [[Compression]]
 - **项目**　[[Project0 2048]] · [[Project1 GuitarHero]] · [[Project3 BYOW]]
 
+## 课程工程
+
+[打开 CS61B 工程](file:///D:/cxy/program/cs61b/sp21-s1234) · [配套库](file:///D:/cxy/program/cs61b/sp21-s1234/library-sp21)
+
+- **实验**　[lab1](file:///D:/cxy/program/cs61b/sp21-s1234/lab1) · [lab2](file:///D:/cxy/program/cs61b/sp21-s1234/lab2) · [lab2setup](file:///D:/cxy/program/cs61b/sp21-s1234/lab2setup) · [lab3](file:///D:/cxy/program/cs61b/sp21-s1234/lab3) · [lab4](file:///D:/cxy/program/cs61b/sp21-s1234/lab4) · [lab5](file:///D:/cxy/program/cs61b/sp21-s1234/lab5) · [lab6](file:///D:/cxy/program/cs61b/sp21-s1234/lab6) · [lab7](file:///D:/cxy/program/cs61b/sp21-s1234/lab7) · [lab8](file:///D:/cxy/program/cs61b/sp21-s1234/lab8)
+- **项目**　[proj0](file:///D:/cxy/program/cs61b/sp21-s1234/proj0) · [proj1](file:///D:/cxy/program/cs61b/sp21-s1234/proj1) · [proj1ec](file:///D:/cxy/program/cs61b/sp21-s1234/proj1ec) · [proj2](file:///D:/cxy/program/cs61b/sp21-s1234/proj2) · [proj3](file:///D:/cxy/program/cs61b/sp21-s1234/proj3)
+
 ## 原课程笔记
 
 以下保留已有讲次和原题名。没有编号的笔记按原目录顺序排列。

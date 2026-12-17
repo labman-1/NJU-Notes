@@ -190,46 +190,48 @@ void transpose(array dst, array src) {
 假设该段程序运行的计算机中 sizeof(int)=4，且只有一级 cache，其中 L1 data cache 的数据区大小为 32B，采用直接映射、回写方式，块大小为 16B，初始时为空。数组 dst 从主存地址 0000 C000H 开始存放，数组 src 从主存地址 0000 C040H 开始存放。填写表 6.1，说明数组元素 src[row][col] 和 dst[row][col] 各自映射到 cache 哪一行，访问是命中（hit）还是缺失（miss）。若 L1 data cache 的数据区大小改为 128B，重新填写表中的内容。
 
 **解答**
-表 6.1（数据区 32B；src 的第一格保留教材给出的示例）：
-cache有2行
+表 6.1（数据区 32B，cache 共 2 行）：
+src：
+
+|       | col=0  | col=1  | col=2  | col=3  |
+| ----- | ------ | ------ | ------ | ------ |
+| row=0 | 0/miss | 0/miss | 0/hit  | 0/miss |
+| row=1 | 1/miss | 1/hit  | 1/miss | 1/hit  |
+| row=2 | 0/miss | 0/miss | 0/hit  | 0/miss |
+| row=3 | 1/miss | 1/hit  | 1/miss | 1/hit  |
+
+dst：
+
+|       | col=0  | col=1  | col=2  | col=3  |
+| ----- | ------ | ------ | ------ | ------ |
+| row=0 | 0/miss | 0/miss | 0/miss | 0/miss |
+| row=1 | 1/miss | 1/miss | 1/miss | 1/miss |
+| row=2 | 0/miss | 0/miss | 0/miss | 0/miss |
+| row=3 | 1/miss | 1/miss | 1/miss | 1/miss |
+|       |        |        |        |        |
+
+32B 时共访问 32 次，命中 6 次、缺失 26 次，命中率为 18.75%。
+
+数据区改为 128B 时，cache 共 8 行：
 src：
 
 |       | col=0  | col=1 | col=2 | col=3 |
 | ----- | ------ | ----- | ----- | ----- |
-| row=0 | 0/miss | 0/命中  | 0/命中  | 0命中   |
-| row=1 | 1/缺失   | 1/命中  |       |       |
-| row=2 | 0/缺失   |       |       |       |
-| row=3 | 1/缺失   |       |       |       |
-
-dst：
-行数为8
-
-|       | col=0 | col=1 | col=2 | col=3 |
-| ----- | ----- | ----- | ----- | ----- |
-| row=0 | 0     | 0     | 0     | 0     |
-| row=1 | 1     |       |       |       |
-| row=2 | 0     |       |       |       |
-| row=3 | 1     |       |       |       |
-
-数据区改为 128B 时：
-
-src：
-
-| | col=0 | col=1 | col=2 | col=3 |
-|------|-------|-------|-------|-------|
-| row=0 | | | | |
-| row=1 | | | | |
-| row=2 | | | | |
-| row=3 | | | | |
+| row=0 | 4/miss | 4/hit | 4/hit | 4/hit |
+| row=1 | 5/miss | 5/hit | 5/hit | 5/hit |
+| row=2 | 6/miss | 6/hit | 6/hit | 6/hit |
+| row=3 | 7/miss | 7/hit | 7/hit | 7/hit |
 
 dst：
 
-| | col=0 | col=1 | col=2 | col=3 |
-|------|-------|-------|-------|-------|
-| row=0 | | | | |
-| row=1 | | | | |
-| row=2 | | | | |
-| row=3 | | | | |
+|       | col=0  | col=1 | col=2 | col=3 |
+| ----- | ------ | ----- | ----- | ----- |
+| row=0 | 0/miss | 0/hit | 0/hit | 0/hit |
+| row=1 | 1/miss | 1/hit | 1/hit | 1/hit |
+| row=2 | 2/miss | 2/hit | 2/hit | 2/hit |
+| row=3 | 3/miss | 3/hit | 3/hit | 3/hit |
+
+128B 时共访问 32 次，命中 24 次、缺失 8 次，命中率为 75%。
 
 ## 习题 19
 

@@ -1,0 +1,117 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数构考前 · 变式练习</title><style>*{box-sizing:border-box}html{--paper:#fff;--ink:#172f45;--muted:#53677b;--rule:#d5dee3;--sea:#086853;--pale:#e1f4ec;--bg:#f1f4f5;--dark:#112f42;--amber:#87400e}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.62 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}button,select,input,textarea{font:inherit;border:1px solid #b5c4cc;border-radius:7px;color:inherit;background:white;min-width:0}button,select{padding:8px 12px;font-size:14px;font-weight:600;cursor:pointer}button:disabled{opacity:.4;cursor:default}button:hover:not(:disabled),select:hover{background:#e6f5f0;color:#065b49;border-color:var(--sea)}:focus-visible{outline:3px solid #4588c1;outline-offset:1px}.primary,.active{background:var(--sea);color:white;border-color:var(--sea)}.plain{color:var(--muted);border-color:transparent;background:none}textarea{display:block;width:100%;padding:10px 12px;resize:vertical;margin:7px 0;min-height:80px;line-height:1.55}h1,h2,h3,p,figure{margin:0}h1{font-size:23px;line-height:1.45;letter-spacing:.025em}h2{font-size:24px;line-height:1.4;margin:5px 0 9px}h3{font-size:17px}small,.hint{color:var(--muted);font-size:13px;line-height:1.6}.wrap{width:min(1160px,94%);margin:auto}.header{background:var(--dark);color:white;border-top:4px solid #80d5b8}.header>.wrap{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 0}.header small{color:#b4d4dc;letter-spacing:.08em}.row,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.row{justify-content:space-between}.box{background:white;border:1px solid var(--rule);border-radius:15px;padding:20px 24px}.eyebrow{font-weight:700;font-size:13px;color:var(--sea);letter-spacing:.045em}.light{background:var(--pale);color:var(--sea);border-color:#b1dfcd}.warn{color:var(--amber);background:#fff1e1;border-color:#f1c59e}main{padding-top:20px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;align-items:start}aside.box{padding:14px}aside h3{padding:3px 8px 11px}aside nav{display:grid;gap:4px}aside nav button{width:100%;text-align:left;display:block;padding:10px;border:1px solid transparent;border-radius:9px}aside nav button strong{font-size:15px;display:block}aside nav button small{display:block;font-weight:400;font-size:12px}aside nav button.active{color:var(--sea);background:var(--pale);border-color:#bce6d7}.footer{color:var(--muted);font-size:13px;padding:16px 0 30px}.bar{border-bottom:1px solid var(--rule);padding-bottom:15px;margin-bottom:16px}.clock{font:600 28px/1 Consolas,monospace;color:var(--sea);letter-spacing:.01em}.prompt{font-size:17px;padding:12px 15px;background:#eef8f4;border-left:4px solid var(--sea);border-radius:2px 8px 8px 2px;line-height:1.7;margin:12px 0 17px}.split{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:16px;margin:14px 0 18px}figure{background:#f5f8fa;border:1px solid #e4ebf0;border-radius:10px;overflow:hidden;text-align:center;padding:11px 6px 5px}svg{width:100%;max-height:214px;display:block}svg text{font:600 18px Consolas,monospace;fill:var(--ink);text-anchor:middle;dominant-baseline:central}svg line{stroke:#688394;stroke-width:2}svg circle{fill:white;stroke:#16806e;stroke-width:2}table{width:100%;border-collapse:collapse;text-align:center;font:15px/1.55 Consolas,"Microsoft YaHei",monospace}td,th{border:1px solid #dbe4ea;padding:5px 6px}th{background:#f1f5f7;font-weight:bold}td input{text-align:center;max-width:70px;width:100%;padding:5px 0;background:#fff}.tableScroll{overflow:auto;margin:10px 0}caption{text-align:left;font:600 14px/1.5 "Microsoft YaHei";padding-bottom:7px}.panel{border-top:1px solid var(--rule);margin-top:17px;padding-top:14px}.pick{display:none}.headbtn{background:#21465b;color:white;border-color:#597a8b}dialog{border:1px solid var(--rule);border-radius:14px;color:var(--ink);padding:22px 24px;width:min(720px,94%);max-height:86vh}dialog::backdrop{background:#08223280}dialog textarea{height:39vh}code{font:15px Consolas,"Microsoft YaHei",monospace}button[aria-pressed=true]{color:#075848;background:var(--pale);border-color:#aadccb}button.flag[aria-pressed=true]{color:var(--amber);background:#fff1e1;border-color:#f1c59e}
+@media(max-width:900px){main{grid-template-columns:1fr;gap:10px;padding-top:12px}aside{display:none}.pick{display:block;width:100%;padding:11px}.box{padding:15px}h1{font-size:19px}h2{font-size:21px}.header>.wrap{gap:12px;min-height:65px}.header button{font-size:13px;padding:6px 9px}.header small{font-size:12px}}@media(max-width:640px){.split{grid-template-columns:minmax(0,1fr);gap:6px}.box{padding:13px}.header>.wrap{gap:6px;flex-wrap:wrap}.header small{letter-spacing:0}.header .actions{gap:4px}.row,.actions{gap:6px}.prompt{font-size:16px;padding:10px 12px}.clock{font-size:23px}td,th{padding:3px}button{font-size:13px;padding:7px 9px}.footer{font-size:12px}.bar{padding-bottom:10px;margin-bottom:10px}body{font-size:15px}dialog{padding:13px}}
+main{grid-template-columns:242px minmax(0,1fr)}.id{display:flex;align-items:center;gap:6px}#seed{max-width:86px;padding:8px 6px;text-align:center;font:600 18px Consolas,monospace}#where{padding:8px 0 0;font-size:13px;color:var(--muted)}#given{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85}#view svg{max-height:230px}#view figure{margin:12px auto}#view figcaption{font-size:13px;color:#51667c}#view table{max-width:490px;margin:12px auto}#view td,#view th{padding:5px}#extra{display:none}#choice{max-width:100%}#prompt{margin:13px 0 12px}#window{min-width:0}.row.bot{margin-top:12px}#paper{font-size:14px;line-height:1.55}#history{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}#history button{font-size:12px;padding:5px 10px;margin:3px 4px 0 0;color:var(--sea)}.stamp{font-weight:600;color:#095e53}.cell{padding:4px 8px;font:600 15px Consolas;background:#e6f5ed;color:#0b5c51;border-radius:6px;display:inline-block}#board{margin-top:10px}.fine{color:#c3e3ea;font-size:13px;text-underline-offset:4px}.footer{line-height:1.7}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#extra{display:block}#historySmall{display:block}.header .wrap{min-height:64px}#extra select{width:100%}}@media(max-width:510px){#window .actions{gap:4px}#seed{font-size:16px;max-width:67px}#regenerate{padding:6px}#where{font-size:12px}h2{margin-top:9px}.bar{gap:10px}}
+@media print{body{background:white}main{display:block}aside,.header,.bar,button,.bot,#extra,.footer,#notice,textarea,#where,#resumeFoot{display:none!important}.box{border:0}h2{font-size:17pt}#view svg{max-height:62mm}.prompt{background:white;color:black}#draftLabel{font-size:11pt}.wrap{width:100%}}
+</style><body>
+<header class="header"><div class="wrap"><div><h1>数构考前 · 变式练习</h1><small>8 个专题　/　按薄弱点自选</small></div><div class="actions"><a class="fine" href="午后数构练习.html">返回午后练习</a><button id="print" class="headbtn">打印本题</button></div></div></header>
+<main class="wrap"><aside class="box"><h3>要重测什么？</h3><nav id="topics"></nav><div id="history"><strong class="hint">本次打开过的题</strong><div id="recent"></div></div></aside>
+<div id="extra"><select id="choice" aria-label="主题"></select></div>
+<section class="box" id="window">
+<div class="row bar"><div class="id"><label for="seed" class="hint">编号</label><input id="seed" type="text" maxlength="4" inputmode="numeric" aria-label="输入 1 到 9999 的整数"><button id="go">调出</button><button class="light" id="regenerate">换一题</button></div><div class="actions"><strong class="clock" id="time"></strong><button class="primary" id="run">开始</button><button class="plain" id="again">重置计时</button></div></div>
+<div class="row"><span class="eyebrow" id="minutes"></span><span id="ref" class="cell"></span></div>
+<h2 id="heading"></h2><div id="given"></div><div id="view"></div><div class="prompt" id="prompt"></div>
+<label id="draftLabel" for="draft" class="stamp">独立尝试</label><textarea id="draft" rows="4" spellcheck="false" placeholder="写思路或记下卡点，画图可另用纸。切题时本页保留本次草稿，刷新或关闭前请下载。"></textarea>
+<div class="row bot"><span class="hint" id="notice" role="status">先作答，核对后再换条件。</span><div class="actions"><button id="save">下载本题</button><button id="copy">复制给助教</button><button class="primary" id="all">导出本次草稿</button></div></div>
+<p id="where">同一版本中输入相同专题和编号可重现题面。编号范围 1–9999，不同编号有可能出到相同题。不会自动批改。</p>
+</section></main>
+<footer class="wrap footer">考前只抽需要重测的题，不计打卡总数。点击「复制给助教」可带上题面和本次尝试。草稿只存在当前页面内存中。</footer>
+<dialog id="box"><div class="row"><h3>复制本题</h3><button id="close">关闭</button></div><textarea id="paper" readonly></textarea><small>请按 Ctrl+C 复制，或长按文本选取。</small></dialog>
+<script>const categories=['Floyd 单轮','AVL 删除','失败查找','B 树调整','堆排序','并查集','关键路径','KMP 回退'];
+function generate(kind,seed){
+ let x=seed*113+kind*193+764934;
+ function rand(n){x=(Math.imul(x,1664525)+1013904223)>>>0;return Math.floor(x*n/4294967296)}
+ function shuffle(a){a=a.slice();for(let j=a.length-1;j;j--){const k=rand(j+1);[a[k],a[j]]=[a[j],a[k]]}return a}
+ const nums=(n)=>{let v=3+rand(8);return Array.from({length:n},()=>v+=2+rand(6))};
+ let args={},statement='',ask='',diagram='',minutes=[5,7,8,8,8,7,10,6][kind];
+ if(kind===0){
+ const a=shuffle([...'ABCDE']),k=a[0],edges=[],ws=shuffle([1,2,3,4,5,6,7,8,9,10,11,12,13]);
+ let add=(i,j)=>edges.push([a[i],a[j]].sort().join('')+' '+ws.pop());
+ add(0,1);add(0,2);add(0,3);add(1,4);add(3,4);if(rand(2))add(2,4);if(rand(2))add(1,3);
+ edges.sort();const M=Array.from({length:5},(_,i)=>Array.from({length:5},(_,j)=>i===j?0:'∞'));
+ for(const e of edges){let i=e.charCodeAt(0)-65,j=e.charCodeAt(1)-65;M[i][j]=M[j][i]=Number(e.slice(3))}
+ args={M,k,edges};statement='无向带权图。边及权值为 '+edges.join('、')+'，无其他边。初始矩阵只记直达距离，对角为 0。';
+ ask='本轮只允许 '+k+' 作为中间点。列出严格变短的所有无序点对和新距离。再说明怎样判断某个点对没有变化。';diagram='matrix';
+ }else if(kind===1){
+ const leaf=(l=null,r=null)=>({l,r}),v=()=>leaf(),L=()=>leaf(v()),R=()=>leaf(null,v());
+ const del=v(),short=leaf(del,null);
+ const id=rand(4);let t;if(id===0)t=leaf(short,leaf(leaf(v(),v()),v()));if(id===1)t=leaf(short,leaf(leaf(null,v()),v()));if(id===2)t=leaf(short,leaf(v(),L()));if(id===3)t=leaf(leaf(short,v()),leaf(leaf(v(),L()),leaf(v(),v())));
+
+ function mirror(z){if(z){[z.l,z.r]=[z.r,z.l];mirror(z.l);mirror(z.r)}}
+ if(rand(2))mirror(t);const values=nums(20);let count=0,depth=0;
+ function visit(z,d){if(!z)return;visit(z.l,d+1);z.v=values[count];z.x=count++;z.y=d;depth=Math.max(depth,d);visit(z.r,d+1)}visit(t,0);
+ let lines=[],queue=[t];while(queue.length){const z=queue.shift();if(z.l||z.r)lines.push(z.v+' → ('+(z.l?.v||'∅')+', '+(z.r?.v||'∅')+')');if(z.l)queue.push(z.l);if(z.r)queue.push(z.r)}
+ args={t,count,depth,del:del.v,lines};
+ statement='初始 AVL 树如下，平衡因子按左高减右高。若单旋已经能够恢复平衡，采用单旋。';ask='删除 '+del.v+' 后，沿祖先链从下向上恢复平衡。记录每次选择的失衡点、检查的孩子、类型与旋转方向。最后画出整树并核对中序。';diagram='tree';
+ }else if(kind===2){
+ const h=5+rand(3),m=h+2,a=rand(h),r=[a,a,a,(a+1)%h,(a+2)%h,rand(h)];
+ const vs=shuffle(r.map((v,i)=>v+h*(2*i+1)));
+ if(vs.some((v,i)=>vs.some((u,j)=>i!==j&&Math.abs(u-v)<2)))throw Error('间隔不足');
+ args={vs,h,m};statement='将 '+vs.join('、')+' 依次插入普通二叉搜索树和容量为 '+m+' 的空散列表。下标从 0 开始，h(k) = k mod '+h+'，冲突后沿下标递增循环线性探查，无删除。查询关键码为非负整数。';
+ ask='画出两种结构，分别求失败平均搜索长度。树中各失败区间等可能，按关键码比较次数计。散列表的各个可能初始地址等可能，按实际读取的桶数计。各用一句话说明分母。';
+ }else if(kind===3){
+ const v=nums(16),flip=rand(2),r=rand(3),p=rand(2);let ix=0;const makeLeaf=(n)=>Array.from({length:n},()=>v[ix++]);
+ const node=rich=>{const a=[],keys=[];for(let j=0;j<(rich?3:2);j++){a.push(makeLeaf(rich&&j===r?2:1));if(j<(rich?2:1))keys.push(v[ix++])}return {a,keys}};
+ const a=node(!!flip),top=v[ix++],b=node(!flip),poor=flip?b:a,rich=flip?a:b;
+ const del=poor.a[p][0],ins=rich.a[r][0]+1;const show=n=>'['+n.keys.join(', ')+'] 的叶孩子依次为 '+n.a.map(arr=>'['+arr.join(', ')+']').join('、');
+ args={a,b,top,del,ins};statement='三阶 B 树。每个结点至多两个关键码，非根至少一个。根 ['+top+']，孩子从左到右如下。\n'+show(a)+'。\n'+show(b)+'。';
+ ask='两问均从初始树独立出发。① 插入 '+ins+'，溢出时提升中位关键码。② 删除 '+del+'，自底向上调整，优先向同父相邻兄弟借，不能借再合并。逐次画图并指出哪棵子树发生转移。';
+ }else if(kind===4){
+ const arr=shuffle(nums(6));const join=rand(5);let idx=join+1+rand(6-join);arr.splice(idx,0,arr[join]);const coded=arr.map((n,i)=>''+n+(i===join?'甲':i===idx?'乙':''));args={arr,coded};
+ statement='下标从 1 开始。记录序列 '+coded.join('、')+'。只按数字比较，相同关键码的标签仅用于跟踪身份。两孩子相等时选左，父子相等不交换。';
+ ask='自底向上建大根堆。写出初始堆与每次提取堆顶并调整后的完整数组，标明有序区。比较两条等值记录的相对顺序，本例能否证明不稳定？';
+ }else if(kind===5){
+ const v=shuffle([1,2,3,4,5,6,7,8,9]);const a=[[0,1],[2,3],[0,2]],b=[[4,5],[4,6],[4,7],[4,8]],ops=[];
+ while(a.length||b.length)ops.push((!b.length||a.length&&rand(2)?a:b).shift());
+ ops.push(rand(2)?[0,4]:[4,0]);let list=ops.map(pair=>pair.map(i=>v[i]));args={list};
+ statement='1 至 9 各自成集。依次 Union '+list.map(p=>'('+p.join(',')+')').join('、')+'。不压缩路径，平局时第二棵根挂到第一棵根。根的父结点填自身。';
+ ask='分别按高度和按集合大小合并。写出最后一次合并前后的两组父结点表，并解释最后一步各自选择哪个根。';
+ }else if(kind===6){
+ const order=shuffle([1,2,3,4,5,6]),template=[[0,1],[0,2],[1,3],[1,4],[2,3],[2,4],[3,5],[4,5]];
+ const edges=shuffle(template.map(([i,j])=>[order[i],order[j],2+rand(8)]));args={order,edges};
+ statement='下列活动的工期以天为单位。项目从时刻 0 开始，只考虑前置约束，允许并行。\n'+edges.map(([u,v,w])=>u+'→'+v+'('+w+')').join('　');
+ ask='列一个拓扑序，给出最早完工时刻。以该时刻为截止时间，列各活动最早、最迟开始时刻，写出全部关键路径。';
+ }else{
+ const a=shuffle([...'abcde']),block=a.slice(0,2+rand(2)).join(''),t=block.repeat(2)+block[0]+a[4],p=t.slice(0,-1)+block[1]+a[3]+t;
+ args={t,p};statement='模式串 '+t+'，主串 '+p+'。下标从 0 开始。前缀表的第 i 项定义为模式串从 0 到 i 的前缀中，最长相同真前后缀的长度，无则为 0。';
+ ask='写出前缀表，手推 KMP 到首次完整匹配。逐次记录失配时主串和模式串的下标、回退后模式串的下标，最后报告首次匹配的起点。';
+ }
+ return {kind,seed,args,statement,ask,diagram,minutes}
+}
+const $=id=>document.getElementById(id),label=q=>'DS'+(q.kind+1)+'-'+String(q.seed).padStart(4,'0'),work=new Map(),recent=[];
+function draw(q){
+ if(q.diagram==='matrix')return '<table><caption>初始距离矩阵</caption><tr><th></th>'+[...'ABCDE'].map(c=>'<th>'+c+'</th>').join('')+'</tr>'+q.args.M.map((row,i)=>'<tr><th>'+'ABCDE'[i]+'</th>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table>';
+ if(q.diagram!=='tree')return '';
+ const {count,depth,t,lines}=q.args,pt=z=>[32+z.x*61,26+z.y*67];let a='',b='';
+ function walk(z){let [x,y]=pt(z);for(let ch of [z.l,z.r])if(ch){let [u,v]=pt(ch);a+='<line x1="'+x+'" x2="'+u+'" y1="'+y+'" y2="'+v+'"/>';walk(ch)}b+='<circle cx="'+x+'" cy="'+y+'" r="21"/><text x="'+x+'" y="'+y+'">'+z.v+'</text>'}
+ walk(t);return '<figure><svg viewBox="0 0 '+(count*61+4)+' '+(depth*67+52)+'" role="img" aria-label="'+lines.join('，')+'">'+a+b+'</svg><figcaption>删除前的树</figcaption></figure>'
+}
+let current=null,startAt=0,remain=0;
+function seconds(){return startAt?Math.max(0,Math.ceil((startAt-Date.now())/1000)):remain}
+function tick(){let n=seconds();if(!n){startAt=0;remain=0}$('time').textContent=n?String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0'):'到时';$('run').textContent=startAt?'暂停':remain?'开始':'重计'}
+function note(t){$('notice').textContent=t}
+function navigate(kind,seed){
+ if(!Number.isInteger(kind)||!categories[kind]||!Number.isInteger(seed)||seed<1||seed>9999){note('请输入 1–9999 的整数。');return}
+ if(current){let old=work.get(label(current));old.remain=seconds();old.draft=$('draft').value}
+ current=generate(kind,seed);const key=label(current);let st=work.get(key)||{q:current,remain:current.minutes*60,draft:''};work.set(key,st);startAt=0;remain=st.remain;$('draft').value=st.draft;
+ $('seed').value=seed;$('choice').value=kind;$('topics').replaceChildren();
+ categories.forEach((title,i)=>{const b=document.createElement('button');b.className=i===kind?'active':'';b.textContent=(i+1)+'　'+title;b.onclick=()=>navigate(i,+$('seed').value||seed);$('topics').append(b)});
+ $('minutes').textContent='建议 '+current.minutes+' 分钟 · 自拟练习';$('ref').textContent=key;$('heading').textContent=categories[kind];$('given').textContent=current.statement;$('prompt').textContent=current.ask;$('view').innerHTML=draw(current);
+ let p=recent.indexOf(key);if(p>=0)recent.splice(p,1);recent.unshift(key);$('recent').replaceChildren();for(let k of recent.slice(0,7)){let b=document.createElement('button');b.textContent=k+(work.get(k).draft?' •':'');b.onclick=()=>navigate(work.get(k).q.kind,work.get(k).q.seed);$('recent').append(b)}
+ note(st.draft?'本页草稿已调出。':'先作答，核对后再换条件。');tick()
+}
+$('draft').oninput=()=>work.get(label(current)).draft=$('draft').value;
+$('go').onclick=()=>navigate(current.kind,+$('seed').value);$('seed').onkeydown=e=>{if(e.key==='Enter')$('go').click()};
+$('choice').onchange=()=>navigate(+$('choice').value,current.seed);
+$('regenerate').onclick=()=>{let n=current.seed;for(let i=0;i<9999;i++){n=n%9999+1;let v=generate(current.kind,n);if(v.statement!==current.statement||v.ask!==current.ask||v.diagram==='tree'&&v.args.lines.join('')!==current.args.lines.join(''))break}navigate(current.kind,n)};
+$('run').onclick=()=>{if(startAt){remain=seconds();startAt=0}else{if(!remain)remain=current.minutes*60;startAt=Date.now()+remain*1000}tick()};
+$('again').onclick=()=>{startAt=0;remain=current.minutes*60;tick()};
+function record(o){const q=o.q;return ['## '+label(q)+' · '+categories[q.kind],q.statement,q.diagram==='tree'?'结点 → (左，右)，未列出的是叶。\n'+q.args.lines.join('\n'):'',q.ask,'我的尝试',o.draft||'请先让我自主作答。'].filter(Boolean).join('\n\n')}
+const head='# 数构变式练习 · 仅核对本次尝试\n\n请一次追问一个问题。没有作答时先让我自己判断，遇到疑点从最早的一步开始。\n\n',one=()=>head+record(work.get(label(current)));
+function dl(fn,str){const x=document.createElement('a'),u=URL.createObjectURL(new Blob(['\uFEFF',str],{type:'text/markdown;charset=utf-8'}));x.href=u;x.download=fn+'.md';x.click();setTimeout(()=>URL.revokeObjectURL(u),3000)}
+$('save').onclick=()=>dl(label(current),one());$('all').onclick=()=>{const xs=[...work.values()].filter(o=>o.draft.trim());if(!xs.length)return note('还没有文字草稿，可以先下载本题。');dl('数构变式-本次草稿',head+xs.map(record).join('\n\n'));note('已请求导出 '+xs.length+' 道有草稿的题。')};
+$('copy').onclick=async()=>{const t=one();try{await navigator.clipboard.writeText(t);note('已复制题面和尝试。')}catch{$('paper').value=t;$('box').showModal();$('paper').select()}};
+$('close').onclick=()=>$('box').close();$('print').onclick=()=>{if(startAt)$('run').click();window.print()};
+window.addEventListener('beforeunload',ev=>{if([...work.values()].some(v=>v.draft.trim())){ev.preventDefault();ev.returnValue=''}});
+categories.forEach((x,i)=>$('choice').add(new Option(x,i)));navigate(0,127);setInterval(tick,250);
+</script></body></html>

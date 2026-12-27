@@ -34,7 +34,7 @@ const int=(n,max)=>Number.isInteger(n)&&n>=0&&n<=max,str=(s,l)=>typeof s==='stri
 function valid(x){
  if(!obj(x)||x.format!==codec||!int(x.book,books.length-1)||!Array.isArray(x.at)||x.at.length!==books.length||!obj(x.clocks)||!obj(x.entries))return false;
  if(!x.at.every((p,m)=>Array.isArray(p)&&p.length===2&&int(p[0],books[m].qs.length-1)&&int(p[1],books[m].qs[p[0]].asks.length-1)))return false;
- if(!Object.entries(x.clocks).every(([k,t])=>own(lengths,k)&&obj(t)&&int(t.left,lengths[k])&&int(t.end,9e15)&&int(t.spent,1e8)))return false;
+ if(!Object.entries(x.clocks).every(([k,t])=>own(lengths,k)&&obj(t)&&int(t.left,lengths[k])&&int(t.end,9e15)&&int(t.spent,1e8)&&(!own(t,"usedMs")||int(t.usedMs,999))&&(!own(t,"trimMs")||int(t.trimMs,t.left?999:0))))return false;
  return Object.entries(x.entries).every(([k,e])=>allowed.has(k)&&obj(e)&&str(e.text,24000)&&str(e.page,28)&&str(e.sec,5)&&(e.sec===''||(/^\d+$/.test(e.sec)&&int(+e.sec,7200)))&&typeof e.done==='boolean'&&typeof e.flag==='boolean'&&(e.retry===null||str(e.retry,24000)));
 }
 let s=init(), raw=null,locked=false, reason='',incoming=null,repeatIds=[],retrying=false;
@@ -47,13 +47,21 @@ function save(){if(locked)return false;try{if(changed()){warn('另一标签页�
 const next=JSON.stringify(s);localStorage.setItem(K,next);raw=next;$('saved').textContent='本机已保存';return true}catch{warn('无法保存到当前浏览器');return false}}
 window.addEventListener('storage',ev=>{if((ev.key===K||ev.key===null)&&ev.newValue!==raw)warn('另一标签页已有更新')});
 const clock=()=>s.clocks[getKey()]??={left:lengths[getKey()],end:0,spent:0};
-const remaining=(z)=>z.end?Math.min(z.left,Math.max(0,Math.ceil((z.end-Date.now())/1000))):z.left;
-function freeze(z){let r=remaining(z);z.spent+=z.left-r;z.left=r;z.end=0}
+// Keep legacy whole seconds for backups. Round only when displaying the countdown.
+const budgetMs=z=>z.left*1000-(z.trimMs||0);
+const remainingMs=z=>z.end?Math.min(budgetMs(z),Math.max(0,z.end-Date.now())):budgetMs(z);
+const remaining=z=>Math.ceil(remainingMs(z)/1000);
+function freeze(z){
+ if(!z.end)return;
+ const r=remainingMs(z),used=(z.usedMs||0)+budgetMs(z)-r;
+ z.spent+=Math.floor(used/1000);z.usedMs=used%1000;
+ z.left=Math.ceil(r/1000);z.trimMs=z.left*1000-r;z.end=0
+}
 const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
 function pause(){if(clock().end){freeze(clock());save()}tick()}
-function tick(){const z=clock(),r=remaining(z);if(!r&&z.end){freeze(z);save()}$('clock').textContent=r?fmt(r):'时间到';$('start').textContent=z.end?'暂停':r?(r===lengths[getKey()]?'开始计时':'继续计时'):'再计一次'}
-$('start').onclick=()=>{if(clock().end)return pause();const z=clock();if(!z.left)z.left=lengths[getKey()];z.end=Date.now()+z.left*1000;save();tick()};
-$('reset').onclick=()=>{if(confirm('重置本次倒计时？已用时与作答都会保留。')){pause();clock().left=lengths[getKey()];save();tick()}};
+function tick(){const z=clock(),r=remaining(z);if(!r&&z.end){freeze(z);save()}$('clock').textContent=r?fmt(r):'时间到';$('start').textContent=z.end?'暂停':r?(r===lengths[getKey()]&&!z.trimMs?'开始计时':'继续计时'):'再计一次'}
+$('start').onclick=()=>{if(clock().end)return pause();const z=clock();if(!z.left)z.left=lengths[getKey()];z.end=Date.now()+budgetMs(z);save();tick()};
+$('reset').onclick=()=>{if(confirm('重置本次倒计时？已用时与作答都会保留。')){pause();clock().left=lengths[getKey()];clock().trimMs=0;save();tick()}};
 function button(t,f,c=''){const el=document.createElement('button');el.textContent=t;el.className=c;el.onclick=f;return el}
 function linkTo(m,i,j,force=false){if(retrying&&!force)retrying=false;if(seg(m,i)!==getKey())pause();s.book=m;s.at[m]=[i,j];save();render();window.scrollTo(0,0)}
 function inBook(){let result=[];getBook().qs.forEach((q,i)=>q.asks.forEach((a,j)=>{const key=code(s.book,i,j);result.push({q,i,j,a,key,e:s.entries[key]||blank()})}));return result}
@@ -93,7 +101,7 @@ function download(n,v,mime){const a=document.createElement('a');const url=URL.cr
 document.querySelectorAll('.closer').forEach(x=>x.onclick=()=>x.closest('dialog').close());
 function review(){
  pause();const all=inBook(),bk=getBook(),flags=all.filter(x=>x.e.flag),answered=all.filter(x=>x.e.done);
- let time=Object.entries(s.clocks).reduce((n,[id,z])=>n+(id.startsWith(bk.key)?z.spent:0),0);
+ let time=Math.floor(Object.entries(s.clocks).reduce((n,[id,z])=>n+(id.startsWith(bk.key)?z.spent*1000+(z.usedMs||0):0),0)/1000);
  const lookup=all.reduce((n,x)=>n+Number(x.e.sec||0),0);
  const md=['# '+bk.day+' '+bk.name+' · 作答记录','已标记作答 '+answered.length+'/'+all.length+' 问，待复测 '+flags.length+' 问。计时合计 '+fmt(time)+'。'+(bk.key==='I06'?'查书 '+lookup+' 秒。':''),'仅依据本次作答核对。先问我最早卡住的一步，一次推进一问。标记与得分、掌握程度分开记录。'];
  $('summary').innerHTML='<div><b>'+answered.length+' / '+all.length+'</b>已标记作答</div><div><b>'+flags.length+'</b>待复测</div>';
